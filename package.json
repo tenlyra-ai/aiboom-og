@@ -9,7 +9,7 @@
     ".": "./src/index.js"
   },
   "bin": {
-    "aiboom-og": "./bin/aiboom-og.js"
+    "aiboom-og": "bin/aiboom-og.js"
   },
   "files": [
     "bin/",
@@ -37,7 +37,7 @@
   "homepage": "https://aiboom.ai",
   "repository": {
     "type": "git",
-    "url": "https://github.com/tenlyra-ai/aiboom-og.git"
+    "url": "git+https://github.com/tenlyra-ai/aiboom-og.git"
   },
   "bugs": {
     "url": "https://github.com/tenlyra-ai/aiboom-og/issues"
