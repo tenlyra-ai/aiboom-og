@@ -1,0 +1,45 @@
+{
+  "name": "aiboom-og",
+  "version": "1.0.0",
+  "description": "Generate crisp 2K/4K Open Graph (OG) images with accurate typography via Ideogram 4.6 Dev on aiboom.ai",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "aiboom-og": "./bin/aiboom-og.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "og-image",
+    "open-graph",
+    "social-card",
+    "ideogram",
+    "nextjs",
+    "astro",
+    "ai-image",
+    "aiboom",
+    "mcp"
+  ],
+  "homepage": "https://aiboom.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tenlyra-ai/aiboom-og.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tenlyra-ai/aiboom-og/issues"
+  }
+}
