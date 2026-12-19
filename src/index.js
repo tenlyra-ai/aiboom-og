@@ -200,15 +200,15 @@ export async function generateOgImage({
     mcpUrl,
     fetchImpl,
   });
-  const taskId = started?.taskId || started?.id;
-  if (!taskId) throw new Error('aiboom-og: start did not return taskId');
+  const jobId = started?.jobId || started?.taskId || started?.id;
+  if (!jobId) throw new Error('aiboom-og: start did not return jobId');
 
   const deadline = Date.now() + maxWaitMs;
   let finalStatus = null;
   while (Date.now() <= deadline) {
     const st = await callMcpTool({
       toolName: 'status',
-      args: { taskId },
+      args: { jobId, wait_seconds: 15 },
       apiKey,
       mcpUrl,
       fetchImpl,
@@ -238,5 +238,5 @@ export async function generateOgImage({
     await writeFile(outPath, buf);
     bytes = buf.length;
   }
-  return { dryRun: false, taskId, imageUrl: safeImageUrl, outPath, bytes, prompt, quote };
+  return { dryRun: false, jobId, imageUrl: safeImageUrl, outPath, bytes, prompt, quote };
 }

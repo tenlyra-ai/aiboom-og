@@ -82,9 +82,11 @@ test('generateOgImage full flow: quote -> start -> poll -> trusted download to d
       }
       if (tool === 'start') {
         assert.equal(body.params.arguments.quoteToken, 'qt_ok');
-        return { ok: true, status: 200, text: async () => JSON.stringify({ result: { structuredContent: { taskId: 'g_og_1' } } }) };
+        return { ok: true, status: 200, text: async () => JSON.stringify({ result: { structuredContent: { jobId: 'g_og_1' } } }) };
       }
       if (tool === 'status') {
+        assert.equal(body.params.arguments.jobId, 'g_og_1');
+        assert.equal(body.params.arguments.wait_seconds, 15);
         polls += 1;
         const payload = polls === 1
           ? { status: 'running' }
@@ -101,7 +103,7 @@ test('generateOgImage full flow: quote -> start -> poll -> trusted download to d
       fetchImpl,
       sleepImpl: async () => {},
     });
-    assert.equal(r.taskId, 'g_og_1');
+    assert.equal(r.jobId, 'g_og_1');
     assert.equal(r.bytes, pngBytes.length);
     assert.deepEqual(readFileSync(outPath), pngBytes);
   } finally {

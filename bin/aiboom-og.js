@@ -64,7 +64,7 @@ async function main() {
     process.stdout.write(JSON.stringify({ ok: true, mode: 'quote', modelId: res.modelId, resolution: res.resolution, quote: res.quote }, null, 2) + '\n');
     return;
   }
-  process.stdout.write(JSON.stringify({ ok: true, taskId: res.taskId, outPath: res.outPath, bytes: res.bytes, imageUrl: res.imageUrl }, null, 2) + '\n');
+  process.stdout.write(JSON.stringify({ ok: true, jobId: res.jobId, outPath: res.outPath, bytes: res.bytes, imageUrl: res.imageUrl }, null, 2) + '\n');
 }
 
 main().catch((err) => {
