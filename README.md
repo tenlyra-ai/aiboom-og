@@ -1,11 +1,17 @@
 # aiboom-og
 
-Zero-dependency CLI & ESM library to generate crisp **2K / 4K Open Graph (OG) images** with accurate typography for Next.js, Astro, Hugo, and blogs — powered by **Ideogram 4.6 Dev** on [aiboom.ai](https://aiboom.ai).
+> **[Start Free at aiboom.ai (45 Free Credits — No Card Required) →](https://aiboom.ai/?utm_source=npm&utm_medium=readme&utm_campaign=aiboom_og)**
+>
+> Generate crisp **2K / 4K Open Graph (OG) images** with accurate typography via **Ideogram 4.6 Dev** — plus unlock **Seedance 2.6**, **Kling 4.5**, **Nano Banana 3**, and **Suno V6** under one **`$9/mo` Wholesale Club** (250 credits included, ~`$0.034` per 2K OG card, 100% auto-refund on failed jobs).
+>
+> **[Get Your Free API Key in 30 Seconds →](https://aiboom.ai/#s-mcp?utm_source=npm&utm_medium=readme&utm_campaign=aiboom_og)**
+
+Zero-dependency CLI & ESM library to generate crisp **2K / 4K Open Graph (OG) images** with accurate typography for Next.js, Astro, Hugo, and blogs — powered by **Ideogram 4.6 Dev** on [aiboom.ai](https://aiboom.ai/?utm_source=npm&utm_medium=readme&utm_campaign=aiboom_og).
 
 - **Spotless text rendering:** uses `ideogram_46_dev` (`2K` or `4K`) instead of blurry diffusion text.
 - **Exact server quote before spend:** inspect exact cost with `--dry-run` / `quoteOgImage()`.
 - **100% auto-refund** on technical failures or timeouts.
-- **Wholesale Club pricing on [aiboom.ai](https://aiboom.ai):** `$9/mo` Wholesale Club with eternal USD wallet (~`$0.034` per 2K card, ~`$0.068` per 4K card) and **45 free credits** after verified sign-in.
+- **Wholesale Club pricing on [aiboom.ai](https://aiboom.ai/?utm_source=npm&utm_medium=readme&utm_campaign=aiboom_og):** `$9/mo` Wholesale Club (250 credits included + eternal USD wallet, ~`$0.034` per 2K card, ~`$0.068` per 4K card) and **45 free credits** on sign-in (Google, ChatGPT, Telegram, or Email).
 
 ## Quick Start (CLI)
 
